@@ -1,8 +1,8 @@
 # Orbit Download Manager privacy policy
 
-**Chrome extension** · Last updated December 26, 2026
+**Windows app and Chrome extension** · Last updated December 26, 2026
 
-Orbit finds media in your tabs and lets you send supported files to Orbit Download Manager on your Windows PC. You can view the media list without the desktop app.
+Orbit Download Manager by omni.apps downloads files on your Windows PC. The optional Chrome extension finds media in your tabs and lets you send supported files to the app. You can view the media list without the desktop app.
 
 > [!IMPORTANT]
 > **Automatic handoff is on by default.** Orbit can send an eligible browser download’s URL and file details to the local Windows app without a separate click. Turn off **Automatic handoff** in the extension popup to keep ordinary downloads in Chrome.
@@ -10,6 +10,12 @@ Orbit finds media in your tabs and lets you send supported files to Orbit Downlo
 [Data access](#what-orbit-reads-and-why) · [Where data goes](#where-data-goes) · [Your controls](#storage-retention-and-your-choices) · [Limited Use](#chrome-web-store-limited-use) · [Contact](#contact-the-developer)
 
 ## What Orbit reads and why
+
+### Windows app
+
+When you enter a download link, Orbit uses it to contact the source server and save the file in your chosen folder. Orbit checks standard Windows installation folders and application registrations for compatible browsers. It does not scan browser history or saved passwords. When browser integration is enabled, Orbit registers its local connector under your Windows account. On first interactive launch, it can open the official extension listing in each detected browser. The optional test page serves sample files on your computer using a temporary local address.
+
+Orbit can start in the system tray at sign-in to receive downloads. You can disable startup in Windows Settings under **Apps → Startup**. To remove connector registrations for this copy, choose **Browsers → Disconnect** before uninstalling. Partial files and resume records are stored in your download folder. Microsoft handles Store licensing and payments. Orbit does not receive your card details.
 
 ### Media on websites
 
@@ -55,4 +61,4 @@ Orbit’s use and transfer of information received through Google APIs comply wi
 
 ## Contact the developer
 
-For privacy questions or requests, use the developer contact information on the Orbit Download Manager listing in the Chrome Web Store. Include the extension version and a short description of your question. Avoid sending private download links, access tokens or passwords.
+For privacy questions or requests, use the developer contact information on the [Orbit Download Manager listing in the Chrome Web Store](https://chromewebstore.google.com/detail/orbit-download-manager/iolbilbikecpjahnpihignjbomehkcjh). Include the app or extension version and a short description of your question. Avoid sending private download links, access tokens or passwords.
