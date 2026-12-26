@@ -13,7 +13,7 @@ Orbit finds media in your tabs and lets you send supported files to Orbit Downlo
 
 ### Media on websites
 
-On HTTP and HTTPS sites you allow, Orbit checks media players, embedded frames, resource timings and network response details as pages load and play. It uses tab IDs, page and media URLs, source domains, file names, content types, sizes and resolution labels to build each tab’s list and update the toolbar count. This happens even when the popup is closed.
+On HTTP and HTTPS sites you allow, Orbit checks media players, embedded frames, resource timings and network response details as pages load and play. Starting with version 1.0.3 it also checks media links, structured page data, player configuration and embedded streaming manifests. On YouTube it reads the player’s video ID, title, duration and playback quality for display only. It uses tab IDs, page and media URLs, source domains, media or page titles, file names, content types, sizes, bitrates and resolution labels to build each tab’s list and update the toolbar count. This happens even when the popup is closed.
 
 Orbit checks the responding server’s IP address to decide whether it can inspect a streaming playlist. With Chrome DevTools open, Orbit can also read completed Network entries for media URLs, types and sizes. It does not export the full network log.
 
@@ -29,13 +29,13 @@ Orbit checks the local connector when the extension is installed or updated, whe
 
 ### The Orbit app on your computer
 
-When you choose a media item or automatic handoff applies, Chrome’s native messaging channel passes the source URL, suggested file name, transfer type and, when available, file size to the local Orbit connector. URLs can contain temporary access tokens. Orbit does not copy your browser cookies, passwords or authorization headers to the desktop app.
+When you choose a media item or automatic handoff applies, Chrome’s native messaging channel passes the source URL, suggested file name (which may include the media title), transfer type and, when available, file size to the local Orbit connector. URLs can contain temporary access tokens. Orbit does not copy your browser cookies, passwords or authorization headers to the desktop app.
 
 For automatic handoff, the extension pauses the Chrome download while the app checks the file. If the app accepts it, the extension cancels Chrome’s copy. Starting with version 1.0.2, Orbit also removes that specific canceled entry from Chrome’s download history. If handoff fails, the extension asks Chrome to resume and keeps its entry.
 
 ### Websites and file hosts
 
-Opening the popup can request previously detected HLS playlists from their source servers to find available resolutions. These checks omit cookies, credentials and the page referrer. The desktop app contacts file hosts, media servers and permitted redirect destinations to check and download files. Servers receive the requested URL and connection details, including your IP address. Plain HTTP connections lack the transport encryption provided by HTTPS.
+Opening the popup can request previously detected HLS playlists and, from version 1.0.3, DASH manifests from their source servers to find available resolutions. These checks omit cookies, credentials and the page referrer. The desktop app contacts file hosts, media servers and permitted redirect destinations to check and download files. Servers receive the requested URL and connection details, including your IP address. Plain HTTP connections lack the transport encryption provided by HTTPS.
 
 Orbit has no publisher-operated download server, advertising service or analytics tracker. The Microsoft Store edition of the Windows app uses Microsoft’s services for licenses and purchases. The Chrome extension does not process payment details.
 
