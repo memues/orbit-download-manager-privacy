@@ -1,6 +1,6 @@
 # Orbit Download Manager privacy policy
 
-**Chrome extension** · Version 1.0.1 · Last updated December 24, 2026
+**Chrome extension** · Last updated December 26, 2026
 
 Orbit finds media in your tabs and lets you send supported files to Orbit Download Manager on your Windows PC. You can view the media list without the desktop app.
 
@@ -31,7 +31,7 @@ Orbit checks the local connector when the extension is installed or updated, whe
 
 When you choose a media item or automatic handoff applies, Chrome’s native messaging channel passes the source URL, suggested file name, transfer type and, when available, file size to the local Orbit connector. URLs can contain temporary access tokens. Orbit does not copy your browser cookies, passwords or authorization headers to the desktop app.
 
-For automatic handoff, the extension pauses the Chrome download while the app checks the file. If the app accepts it, the extension cancels Chrome’s copy. If handoff fails, the extension asks Chrome to resume.
+For automatic handoff, the extension pauses the Chrome download while the app checks the file. If the app accepts it, the extension cancels Chrome’s copy. Starting with version 1.0.2, Orbit also removes that specific canceled entry from Chrome’s download history. If handoff fails, the extension asks Chrome to resume and keeps its entry.
 
 ### Websites and file hosts
 
